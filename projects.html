@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects - My Portfolio</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>My Projects</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html#hero">Home</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <h2>Featured Projects</h2>
+    <p>Here are some of the projects I’ve worked on recently. Click below to explore details.</p>
+    
+    <button id="openModal">View Project Details</button>
+  </section>
+
+  <!-- Slider Section -->
+  <section class="slider">
+    <div class="slides">
+      <div class="slide active">Project 1: A responsive e-commerce website with cart and checkout system.</div>
+      <div class="slide">Project 2: A travel guide web app with dynamic search and booking features.</div>
+      <div class="slide">Project 3: A personal blog website with a clean and modern UI.</div>
+    </div>
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </section>
+
+  <!-- Modal -->
+  <div id="myModal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <h3>Project Title</h3>
+      <p>This modal contains detailed information about a selected project. You can describe features, tools used, and even link to the live demo or GitHub repository.</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
